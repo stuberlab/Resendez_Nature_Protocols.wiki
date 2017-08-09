@@ -8,4 +8,4 @@ Resendez SL et al. Visualization of cortical, subcortical and deep brain neural 
 [doi: 10.1038/nprot.2016.021](http://dx.doi.org/10.1038/nprot.2016.021)
 
 Jennings JH, Ung RL et al. Visualizing hypothalamic network dynamics for appetitive and consummatory behaviors. _Cell_ (2015).  
-[doi: 10.1016/j.cell.2014.12.026](http://dx.doi.org/10.1016/j.cell.2014.12.026){:target="_blank"}
+[doi: 10.1016/j.cell.2014.12.026](http://dx.doi.org/10.1016/j.cell.2014.12.026)
