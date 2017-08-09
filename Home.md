@@ -1,4 +1,4 @@
-###Welcome to the Resendez_Nature_Protocols wiki!
+### Welcome to the Resendez_Nature_Protocols wiki!
 
 - [[Notes on cell registration between experiments|Notes on cell registration between experiments]]
 
