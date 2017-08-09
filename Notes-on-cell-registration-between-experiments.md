@@ -2,7 +2,7 @@ _Note: this code has been tested with **MATLAB r2015a**_
 
 This method pairs neurons from separate recordings based on x,y proximity. Spatial cell maps from separate experiments are registered to each other, and transformed coordinates are paired based on nearest neighbor distance. z position is not considered in this algorithm.
 
-To run co-registration algorithm you will need to use Mosaic to extract individual tiff files for each cell as well as the merged spatial map of all cells. Tiff images should be named `ics*.tif` and merged image should be named `AVG_ics.tif`. Images for separate experiments (days) should have separate paths.
+To run co-registration algorithm you will need to use Mosaic to extract individual tiff files for each cell for each experiment. Tiff images should be named `ics*.tif`. Images for separate experiments (days) should have separate paths.
 
 ### Cell registration in MATLAB
 1. Download files and add path to all files in MATLAB
