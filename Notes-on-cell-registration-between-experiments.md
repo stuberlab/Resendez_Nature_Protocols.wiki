@@ -18,7 +18,7 @@ To run co-registration algorithm you will need to use Mosaic to extract individu
 [newmap, coordtf, tform] = mapReg;
 ```
 
-4. Use `pair.m` to register cells across sessions. Inputs are coordinates from 'reference' set and the transformed coordinates generated from the previous step (3), first and second input argument, respectively. The third input argument sets the threshold for maximum distance to pair neurons between sets (note: 3 is used as a place holder and should be determined in relation to the size of your cell population. Please see Ziv et al and Jennings et al.). Outputs are an array (of same size as reference set) of the matching pair for the first set from the second set and the distance between each pair.  
+4. Use `pair.m` to register cells across sessions. Inputs are coordinates from 'reference' set and the transformed coordinates generated from the previous step (3), first and second input argument, respectively. The third input argument sets the threshold for maximum distance to pair neurons between sets (note: 3 is used as a place holder and should be determined in relation to the size of your cell population. Please see Ziv et al and Jennings et al.). Outputs are (1) an array of the matching pair cell from reference set (if no match, an index greater than number of cells of reference will be assigned) and (2) the distance between each pair.  
 `neighbors.m` may be useful for deciding threshold.
 
 ```matlab
